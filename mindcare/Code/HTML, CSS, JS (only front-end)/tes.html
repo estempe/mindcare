@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tes Mandiri - MindCare</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .hidden { display: none; }
+        .fade-in { animation: fadeIn 0.5s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"><i class="fas fa-brain"></i> MindCare</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="edukasi.html">Edukasi</a></li>
+                <li><a href="tes.html" class="active">Tes Mandiri</a></li>
+                <li><a href="konseling.html">Konseling</a></li>
+                <li><a href="forum.html">Forum</a></li>
+            </ul>
+        </nav>
+        <a href="login.html" class="btn-masuk">Masuk</a>
+    </header>
+
+    <main>
+        <div class="container">
+            <div id="quizSection" class="fade-in">
+                <h2 style="margin-bottom: 5px;">Tes Kesehatan Mental Mandiri (Self-Check)</h2>
+                <p style="color: #666; margin-bottom: 30px; font-size: 14px;">Jawab pertanyaan berikut berdasarkan perasaan Anda selama <strong>2 minggu terakhir</strong>.</p>
+
+                <div class="card">
+                    <form id="mentalHealthForm">
+                        <div class="quiz-item">
+                            <p>1. Saya merasa cemas, gelisah, atau tegang.</p>
+                            <div class="quiz-options">
+                                <label class="option-label"><input type="radio" name="q1" value="0"><div class="option-btn">0 - Tidak Pernah</div></label>
+                                <label class="option-label"><input type="radio" name="q1" value="1"><div class="option-btn">1 - Jarang</div></label>
+                                <label class="option-label"><input type="radio" name="q1" value="2"><div class="option-btn">2 - Sering</div></label>
+                                <label class="option-label"><input type="radio" name="q1" value="3"><div class="option-btn">3 - Selalu</div></label>
+                            </div>
+                        </div>
+                        <div class="quiz-item">
+                            <p>2. Saya tidak mampu menghentikan atau mengendalikan kekhawatiran.</p>
+                            <div class="quiz-options">
+                                <label class="option-label"><input type="radio" name="q2" value="0"><div class="option-btn">0 - Tidak Pernah</div></label>
+                                <label class="option-label"><input type="radio" name="q2" value="1"><div class="option-btn">1 - Jarang</div></label>
+                                <label class="option-label"><input type="radio" name="q2" value="2"><div class="option-btn">2 - Sering</div></label>
+                                <label class="option-label"><input type="radio" name="q2" value="3"><div class="option-btn">3 - Selalu</div></label>
+                            </div>
+                        </div>
+                        <div class="quiz-item">
+                            <p>3. Saya merasa sedih, tertekan, atau putus asa.</p>
+                            <div class="quiz-options">
+                                <label class="option-label"><input type="radio" name="q3" value="0"><div class="option-btn">0 - Tidak Pernah</div></label>
+                                <label class="option-label"><input type="radio" name="q3" value="1"><div class="option-btn">1 - Jarang</div></label>
+                                <label class="option-label"><input type="radio" name="q3" value="2"><div class="option-btn">2 - Sering</div></label>
+                                <label class="option-label"><input type="radio" name="q3" value="3"><div class="option-btn">3 - Selalu</div></label>
+                            </div>
+                        </div>
+                        <div class="quiz-item">
+                            <p>4. Saya kehilangan minat atau kesenangan dalam melakukan sesuatu.</p>
+                            <div class="quiz-options">
+                                <label class="option-label"><input type="radio" name="q4" value="0"><div class="option-btn">0 - Tidak Pernah</div></label>
+                                <label class="option-label"><input type="radio" name="q4" value="1"><div class="option-btn">1 - Jarang</div></label>
+                                <label class="option-label"><input type="radio" name="q4" value="2"><div class="option-btn">2 - Sering</div></label>
+                                <label class="option-label"><input type="radio" name="q4" value="3"><div class="option-btn">3 - Selalu</div></label>
+                            </div>
+                        </div>
+                         <div class="quiz-item" style="border-bottom: none;">
+                            <p>5. Saya merasa sulit tidur atau tidur terlalu banyak.</p>
+                            <div class="quiz-options">
+                                <label class="option-label"><input type="radio" name="q5" value="0"><div class="option-btn">0 - Tidak Pernah</div></label>
+                                <label class="option-label"><input type="radio" name="q5" value="1"><div class="option-btn">1 - Jarang</div></label>
+                                <label class="option-label"><input type="radio" name="q5" value="2"><div class="option-btn">2 - Sering</div></label>
+                                <label class="option-label"><input type="radio" name="q5" value="3"><div class="option-btn">3 - Selalu</div></label>
+                            </div>
+                        </div>
+                        
+                        <button type="button" id="submitQuiz" class="btn btn-primary btn-block" style="margin-top: 20px;">Lihat Hasil</button>
+                    </form>
+                </div>
+            </div>
+
+            <div id="resultSection" class="hidden fade-in">
+                <div class="result-card">
+                    <div class="result-icon" id="resultIcon"><i class="fas fa-clipboard-check"></i></div>
+                    <h2 class="result-title">Hasil Tes Anda</h2>
+                    <div class="score-box">
+                        <span class="score-number" id="finalScore">0</span><span class="score-total">/ 15</span>
+                    </div>
+                    <p class="result-desc" id="resultText">Memuat hasil...</p>
+                    <div class="result-buttons">
+                        <button onclick="window.location.reload()" class="btn btn-outline" style="color: #666; border-color: #aaa;">Ulangi Tes</button>
+                        <a href="konseling.html" class="btn btn-primary" id="consultBtn">Cari Konselor</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="logo footer-logo"><i class="fas fa-brain"></i> MindCare</div>
+            <div class="copyright">© 2025 Kelompok 3. All Rights Reserved.</div>
+        </div>
+    </footer>
+
+    <div class="sos-btn" style="background-color: #d87a62;"><i class="fas fa-phone-alt"></i> SOS / Darurat</div>
+
+    <div id="emergencyModal" class="modal-overlay">
+        <div class="modal-content">
+            <h2>Bantuan Darurat</h2>
+            <p>Jangan ragu untuk meminta bantuan jika Anda atau orang terdekat dalam bahaya.</p>
+            <div class="emergency-btn-group">
+                <button class="emer-btn"><i class="fas fa-ambulance"></i> Ambulance (119)</button>
+                <button class="emer-btn"><i class="fas fa-heartbeat"></i> Hotline Kemenkes (119 ext 8)</button>
+                <button class="emer-btn"><i class="fas fa-globe"></i> Lembaga Pencegahan Bunuh Diri</button>
+            </div>
+            <button class="close-modal-btn">Tutup</button>
+        </div>
+    </div>
+
+    <script src="user_script.js"></script>
+</body>
+</html>

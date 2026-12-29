@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edukasi - MindCare</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .article-card { animation: fadeIn 0.4s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"><i class="fas fa-brain"></i> MindCare</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="edukasi.html" class="active">Edukasi</a></li>
+                <li><a href="tes.html">Tes Mandiri</a></li>
+                <li><a href="konseling.html">Konseling</a></li>
+                <li><a href="forum.html">Forum</a></li>
+            </ul>
+        </nav>
+        <a href="login.html" class="btn-masuk">Masuk</a>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Artikel Edukasi</h2>
+            
+            <div class="tabs">
+                <button class="tab-btn active">Semua</button>
+                <button class="tab-btn">Remaja</button>
+                <button class="tab-btn">Mahasiswa</button>
+                <button class="tab-btn">Umum</button>
+            </div>
+
+            <div class="features-grid" id="articlesGrid">
+                <div class="card article-card" data-category="mahasiswa" data-representative="true" style="padding: 15px;">
+                    <img src="assets/mengatasi_stress_akademik.jpg" alt="Artikel" class="article-img">
+                    <span class="status-badge" style="background:orange; color:white;">Mahasiswa</span>
+                    <h3 style="margin-top: 10px; font-size: 18px;">Mengatasi Stres Akademik</h3>
+                    <p style="font-size: 13px; color: #666; margin-bottom: 10px;">Tips jitu mengatur waktu dan emosi saat menghadapi tugas kuliah.</p>
+                    <a href="#" style="color: var(--primary-color); font-weight: 600; font-size: 14px;">Baca Selengkapnya →</a>
+                </div>
+                <div class="card article-card" data-category="mahasiswa" style="padding: 15px; display: none;">
+                    <img src="assets/tips_manajemen_waktu.jpg" alt="Artikel" class="article-img">
+                    <span class="status-badge" style="background:orange; color:white;">Mahasiswa</span>
+                    <h3 style="margin-top: 10px; font-size: 18px;">Tips Manajemen Waktu</h3>
+                    <p style="font-size: 13px; color: #666; margin-bottom: 10px;">Cara menyeimbangkan organisasi, kuliah, dan waktu istirahat.</p>
+                    <a href="#" style="color: var(--primary-color); font-weight: 600; font-size: 14px;">Baca Selengkapnya →</a>
+                </div>
+                <div class="card article-card" data-category="mahasiswa" style="padding: 15px; display: none;">
+                    <img src="assets/burnout_saat_skripsi.jpg" alt="Artikel" class="article-img">
+                    <span class="status-badge" style="background:orange; color:white;">Mahasiswa</span>
+                    <h3 style="margin-top: 10px; font-size: 18px;">Burnout saat Skripsi?</h3>
+                    <p style="font-size: 13px; color: #666; margin-bottom: 10px;">Kenali tanda-tandanya dan cara bangkit kembali.</p>
+                    <a href="#" style="color: var(--primary-color); font-weight: 600; font-size: 14px;">Baca Selengkapnya →</a>
+                </div>
+
+                <div class="card article-card" data-category="remaja" data-representative="true" style="padding: 15px;">
+                    <img src="assets/menjaga_pola_tidur_sehat.jpg" alt="Artikel" class="article-img">
+                    <span class="status-badge" style="background:skyblue; color:white;">Remaja</span>
+                    <h3 style="margin-top: 10px; font-size: 18px;">Menjaga Pola Tidur Sehat</h3>
+                    <p style="font-size: 13px; color: #666; margin-bottom: 10px;">Kenapa begadang itu buruk bagi kesehatan mental?</p>
+                    <a href="#" style="color: var(--primary-color); font-weight: 600; font-size: 14px;">Baca Selengkapnya →</a>
+                </div>
+                <div class="card article-card" data-category="remaja" style="padding: 15px; display: none;">
+                    <img src="assets/mengatasi_bullying.jpg" alt="Artikel" class="article-img">
+                    <span class="status-badge" style="background:skyblue; color:white;">Remaja</span>
+                    <h3 style="margin-top: 10px; font-size: 18px;">Mengatasi Bullying</h3>
+                    <p style="font-size: 13px; color: #666; margin-bottom: 10px;">Langkah berani yang bisa kamu ambil jika melihat atau mengalami perundungan.</p>
+                    <a href="#" style="color: var(--primary-color); font-weight: 600; font-size: 14px;">Baca Selengkapnya →</a>
+                </div>
+                <div class="card article-card" data-category="remaja" style="padding: 15px; display: none;">
+                    <img src="assets/membangun_rasa_pd.jpg" alt="Artikel" class="article-img">
+                    <span class="status-badge" style="background:skyblue; color:white;">Remaja</span>
+                    <h3 style="margin-top: 10px; font-size: 18px;">Membangun Rasa PD</h3>
+                    <p style="font-size: 13px; color: #666; margin-bottom: 10px;">Berhenti membandingkan dirimu dengan orang lain di media sosial.</p>
+                    <a href="#" style="color: var(--primary-color); font-weight: 600; font-size: 14px;">Baca Selengkapnya →</a>
+                </div>
+
+                <div class="card article-card" data-category="umum" data-representative="true" style="padding: 15px;">
+                    <img src="assets/membangun_hubungan_positif.jpg" alt="Artikel" class="article-img">
+                    <span class="status-badge" style="background:#388e3c; color:white;">Umum</span>
+                    <h3 style="margin-top: 10px; font-size: 18px;">Membangun Hubungan Positif</h3>
+                    <p style="font-size: 13px; color: #666; margin-bottom: 10px;">Cara menciptakan lingkungan pertemanan yang saling mendukung.</p>
+                    <a href="#" style="color: var(--primary-color); font-weight: 600; font-size: 14px;">Baca Selengkapnya →</a>
+                </div>
+                <div class="card article-card" data-category="umum" style="padding: 15px; display: none;">
+                    <img src="assets/pentingnya_detoks_digital.jpg" alt="Artikel" class="article-img">
+                    <span class="status-badge" style="background:#388e3c; color:white;">Umum</span>
+                    <h3 style="margin-top: 10px; font-size: 18px;">Pentingnya Detoks Digital</h3>
+                    <p style="font-size: 13px; color: #666; margin-bottom: 10px;">Istirahatkan pikiranmu dari hiruk pikuk dunia maya.</p>
+                    <a href="#" style="color: var(--primary-color); font-weight: 600; font-size: 14px;">Baca Selengkapnya →</a>
+                </div>
+                <div class="card article-card" data-category="umum" style="padding: 15px; display: none;">
+                    <img src="assets/meditasi_untuk_pemula.jpg" alt="Artikel" class="article-img">
+                    <span class="status-badge" style="background:#388e3c; color:white;">Umum</span>
+                    <h3 style="margin-top: 10px; font-size: 18px;">Meditasi untuk Pemula</h3>
+                    <p style="font-size: 13px; color: #666; margin-bottom: 10px;">Panduan sederhana memulai meditasi 5 menit sehari.</p>
+                    <a href="#" style="color: var(--primary-color); font-weight: 600; font-size: 14px;">Baca Selengkapnya →</a>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="logo footer-logo"><i class="fas fa-brain"></i> MindCare</div>
+            <div class="copyright">© 2025 Kelompok 3. All Rights Reserved.</div>
+        </div>
+    </footer>
+
+    <div class="sos-btn"><i class="fas fa-phone-alt"></i> SOS / Darurat</div>
+
+    <div id="emergencyModal" class="modal-overlay">
+        <div class="modal-content">
+            <h2>Bantuan Darurat</h2>
+            <p>Jangan ragu untuk meminta bantuan jika Anda atau orang terdekat dalam bahaya.</p>
+            <div class="emergency-btn-group">
+                <button class="emer-btn"><i class="fas fa-ambulance"></i> Ambulance (119)</button>
+                <button class="emer-btn"><i class="fas fa-heartbeat"></i> Hotline Kemenkes (119 ext 8)</button>
+                <button class="emer-btn"><i class="fas fa-globe"></i> Lembaga Pencegahan Bunuh Diri</button>
+            </div>
+            <button class="close-modal-btn">Tutup</button>
+        </div>
+    </div>
+
+    <script src="user_script.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forum Komunitas - MindCare</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><i class="fas fa-brain"></i> MindCare</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="edukasi.html">Edukasi</a></li>
+                <li><a href="tes.html">Tes Mandiri</a></li>
+                <li><a href="konseling.html">Konseling</a></li>
+                <li><a href="forum.html" class="active">Forum</a></li>
+            </ul>
+        </nav>
+        <a href="login.html" class="btn-masuk">Masuk</a>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2 style="margin-bottom: 5px;">Forum Komunitas</h2>
+            <p style="color: #666; margin-bottom: 20px;">Ruang aman untuk berbagi cerita. Tetap sopan dan saling mendukung.</p>
+
+            <div class="forum-header">
+                <p>Silakan login untuk mulai berbagi cerita.</p>
+                <a href="login.html" class="btn btn-primary" style="margin-top: 10px;">Login Disini</a>
+            </div>
+
+            <div class="card post-card">
+                <div class="post-header">
+                    <i class="fas fa-user-circle" style="font-size: 30px; color: #ccc;"></i>
+                    <div>
+                        <strong>Anonim123</strong>
+                        <span style="font-size: 12px; margin-left: 5px;">• 2 jam lalu</span>
+                    </div>
+                </div>
+                <p>Merasa sangat burnt out dengan tugas akhir... ada saran?</p>
+                <div class="post-actions">
+                    <span><i class="far fa-heart"></i> 5 Dukungan</span>
+                    <span><i class="far fa-comment"></i> 0 Balas</span>
+                </div>
+            </div>
+
+             <div class="card post-card">
+                <div class="post-header">
+                    <i class="fas fa-user-circle" style="font-size: 30px; color: gold;"></i>
+                    <div>
+                        <strong>Sunshine</strong>
+                        <span style="font-size: 12px; margin-left: 5px;">• 5 jam lalu</span>
+                    </div>
+                </div>
+                <p>Hari ini berhasil bangun pagi dan olahraga! Semangat semuanya!</p>
+                <div class="post-actions">
+                    <span><i class="fas fa-heart" style="color: #ef5350;"></i> 12 Dukungan</span>
+                    <span><i class="far fa-comment"></i> 2 Balas</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="logo footer-logo"><i class="fas fa-brain"></i> MindCare</div>
+            <div class="copyright">© 2025 Kelompok 3. All Rights Reserved.</div>
+        </div>
+    </footer>
+
+    <div class="sos-btn"><i class="fas fa-phone-alt"></i> SOS / Darurat</div>
+
+    <div id="emergencyModal" class="modal-overlay">
+        <div class="modal-content">
+            <h2>Bantuan Darurat</h2>
+            <p>Jangan ragu untuk meminta bantuan jika Anda atau orang terdekat dalam bahaya.</p>
+            <div class="emergency-btn-group">
+                <button class="emer-btn"><i class="fas fa-ambulance"></i> Ambulance (119)</button>
+                <button class="emer-btn"><i class="fas fa-heartbeat"></i> Hotline Kemenkes (119 ext 8)</button>
+                <button class="emer-btn"><i class="fas fa-globe"></i> Lembaga Pencegahan Bunuh Diri</button>
+            </div>
+            <button class="close-modal-btn">Tutup</button>
+        </div>
+    </div>
+
+    <script src="user_script.js"></script>
+</body>
+</html>

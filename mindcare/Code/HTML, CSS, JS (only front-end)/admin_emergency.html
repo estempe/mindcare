@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Darurat - Admin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="admin-container">
+        <aside class="sidebar">
+            <div class="logo"><i class="fas fa-brain"></i> MindCare Admin</div>
+            <ul class="sidebar-menu">
+                <li><a href="admin_dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a></li>
+                <li><a href="admin_emergency.html" class="active"><i class="fas fa-ambulance"></i> Kontak Darurat</a></li>
+                <li><a href="admin_artikel.html"><i class="fas fa-newspaper"></i> Buat Artikel</a></li>
+                <li><a href="admin_konseling.html"><i class="fas fa-calendar-check"></i> Request Konseling</a></li>
+                <li><a href="admin_forum.html"><i class="fas fa-comments"></i> Forum Thread</a></li>
+                <li><a href="index.html" style="margin-top: 40px; color: #ef5350;"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+        </aside>
+
+        <main class="admin-content">
+            <div class="admin-header">
+                <h2>Kelola Kontak Darurat</h2>
+            </div>
+
+            <div class="admin-form-card" style="margin-bottom: 30px;">
+                <h3 style="margin-bottom: 20px;">+ Tambah Kontak Baru</h3>
+                <form id="emergencyForm">
+                    <div style="display: flex; gap: 20px;">
+                        <input type="text" id="emName" class="form-control" placeholder="Nama Layanan (misal: Polisi)" style="flex: 1;" required>
+                        <input type="text" id="emNumber" class="form-control" placeholder="Nomor Telepon" style="flex: 1;" required>
+                    </div>
+                    <div style="margin-top: 15px;">
+                        <select id="emType" class="form-control" style="margin-bottom: 15px;">
+                            <option disabled selected>Pilih Tipe Layanan...</option>
+                            <option>Medis</option>
+                            <option>Keamanan</option>
+                            <option>Psikologis</option>
+                        </select>
+                        <button type="submit" class="btn btn-primary">Simpan Kontak</button>
+                    </div>
+                </form>
+            </div>
+
+            <table class="admin-table" id="emergencyTable">
+                <thead>
+                    <tr>
+                        <th>Nama Layanan</th>
+                        <th>Nomor</th>
+                        <th>Tipe</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ambulance</td>
+                        <td style="color:#ef5350; font-weight:bold;">119</td>
+                        <td>Medis</td>
+                        <td><button class="btn btn-outline btn-delete-row" style="padding: 5px 10px;"><i class="fas fa-trash"></i></button></td>
+                    </tr>
+                    <tr>
+                        <td>Hotline Kemenkes</td>
+                        <td style="color:#ef5350; font-weight:bold;">119 ext 8</td>
+                        <td>Psikologis</td>
+                        <td><button class="btn btn-outline btn-delete-row" style="padding: 5px 10px;"><i class="fas fa-trash"></i></button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+    
+    <script src="admin_script.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Konseling - Admin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="admin-container">
+        <aside class="sidebar">
+            <div class="logo"><i class="fas fa-brain"></i> MindCare Admin</div>
+            <ul class="sidebar-menu">
+                <li><a href="admin_dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a></li>
+                <li><a href="admin_emergency.html"><i class="fas fa-ambulance"></i> Kontak Darurat</a></li>
+                <li><a href="admin_artikel.html"><i class="fas fa-newspaper"></i> Buat Artikel</a></li>
+                <li><a href="admin_konseling.html" class="active"><i class="fas fa-calendar-check"></i> Request Konseling</a></li>
+                <li><a href="admin_forum.html"><i class="fas fa-comments"></i> Forum Thread</a></li>
+                <li><a href="index.html" style="margin-top: 40px; color: #ef5350;"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+        </aside>
+
+        <main class="admin-content">
+            <div class="admin-header">
+                <h2>Permintaan Konseling Masuk</h2>
+            </div>
+
+            <table class="admin-table" id="counselingTable">
+                <thead>
+                    <tr>
+                        <th>User</th>
+                        <th>Dokter Pilihan</th>
+                        <th>Jadwal Request</th>
+                        <th>Keluhan</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Rina Kartika</strong></td>
+                        <td>Dr. Sarah Utami</td>
+                        <td>06 Des, 09:00</td>
+                        <td>"Cemas ujian..."</td>
+                        <td>
+                            <button class="btn btn-primary btn-accept" style="background:#4caf50; padding: 6px 12px; font-size:12px;">
+                                <i class="fas fa-check"></i> Terima
+                            </button>
+                            <button class="btn btn-primary btn-reject" style="background:#ef5350; padding: 6px 12px; font-size:12px;">
+                                <i class="fas fa-times"></i> Tolak
+                            </button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Dimas Anggara</strong></td>
+                        <td>dr. Budi Santoso</td>
+                        <td>06 Des, 13:00</td>
+                        <td>"Insomnia..."</td>
+                        <td>
+                            <button class="btn btn-primary btn-accept" style="background:#4caf50; padding: 6px 12px; font-size:12px;">
+                                <i class="fas fa-check"></i> Terima
+                            </button>
+                            <button class="btn btn-primary btn-reject" style="background:#ef5350; padding: 6px 12px; font-size:12px;">
+                                <i class="fas fa-times"></i> Tolak
+                            </button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+
+    <script src="admin_script.js"></script>
+</body>
+</html>

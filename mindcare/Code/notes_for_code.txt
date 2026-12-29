@@ -1,0 +1,8 @@
+We have already created an admin account for use:
+Admin Username: admin
+Admin Password: admin123
+
+Note:
+- For the full website (both front-end and back-end), we only use the .php folder, where HTML, CSS, and JavaScript are combined.
+
+- The css, js, and html folders only contain our raw front-end source code used for development.

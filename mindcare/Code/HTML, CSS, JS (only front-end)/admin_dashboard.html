@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin - MindCare</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="admin-container">
+        <aside class="sidebar">
+            <div class="logo"><i class="fas fa-brain"></i> MindCare Admin</div>
+            <ul class="sidebar-menu">
+                <li><a href="admin_dashboard.html" class="active"><i class="fas fa-th-large"></i> Dashboard</a></li>
+                <li><a href="admin_emergency.html"><i class="fas fa-ambulance"></i> Kontak Darurat</a></li>
+                <li><a href="admin_artikel.html"><i class="fas fa-newspaper"></i> Buat Artikel</a></li>
+                <li><a href="admin_konseling.html"><i class="fas fa-calendar-check"></i> Request Konseling</a></li>
+                <li><a href="admin_forum.html"><i class="fas fa-comments"></i> Forum Thread</a></li>
+                <li><a href="index.html" style="margin-top: 40px; color: #ef5350;"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+        </aside>
+
+        <main class="admin-content">
+            <div class="admin-header">
+                <h2>Dashboard Overview</h2>
+                <span>Halo, Admin</span>
+            </div>
+
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <i class="fas fa-users" style="font-size: 30px; color: var(--primary-color);"></i>
+                    <div>
+                        <h3>1,250</h3>
+                        <p style="color: #888; font-size: 14px;">Total Users</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-user-md" style="font-size: 30px; color: orange;"></i>
+                    <div>
+                        <h3>45</h3>
+                        <p style="color: #888; font-size: 14px;">Psikolog</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-file-alt" style="font-size: 30px; color: #ef5350;"></i>
+                    <div>
+                        <h3>120</h3>
+                        <p style="color: #888; font-size: 14px;">Artikel</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Aktivitas Terbaru</h3>
+            <br>
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>User</th>
+                        <th>Aktivitas</th>
+                        <th>Waktu</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Budi Santoso</td>
+                        <td>Mendaftar Konseling</td>
+                        <td>10 Menit lalu</td>
+                        <td><span class="status-badge" style="background:orange; color:white;">Pending</span></td>
+                    </tr>
+                    <tr>
+                        <td>Siti Aminah</td>
+                        <td>Komentar di Forum</td>
+                        <td>1 Jam lalu</td>
+                        <td><span class="status-badge" style="background:green; color:white;">Aktif</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+</body>
+</html>

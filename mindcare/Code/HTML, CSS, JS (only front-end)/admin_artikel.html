@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buat Artikel - Admin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="admin-container">
+        <aside class="sidebar">
+            <div class="logo"><i class="fas fa-brain"></i> MindCare Admin</div>
+            <ul class="sidebar-menu">
+                <li><a href="admin_dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a></li>
+                <li><a href="admin_emergency.html"><i class="fas fa-ambulance"></i> Kontak Darurat</a></li>
+                <li><a href="admin_artikel.html" class="active"><i class="fas fa-newspaper"></i> Buat Artikel</a></li>
+                <li><a href="admin_konseling.html"><i class="fas fa-calendar-check"></i> Request Konseling</a></li>
+                <li><a href="admin_forum.html"><i class="fas fa-comments"></i> Forum Thread</a></li>
+                <li><a href="index.html" style="margin-top: 40px; color: #ef5350;"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+        </aside>
+
+        <main class="admin-content">
+            <div class="admin-header">
+                <h2>Buat Artikel Edukasi Baru</h2>
+            </div>
+
+            <div class="admin-form-card">
+                <form id="articleForm">
+                    <div class="form-group">
+                        <label>Judul Artikel</label>
+                        <input type="text" class="form-control" placeholder="Masukkan judul..." required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Kategori</label>
+                        <select class="form-control">
+                            <option>Mahasiswa</option>
+                            <option>Remaja</option>
+                            <option>Umum</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Upload Gambar Cover</label>
+                        <input type="file" class="form-control" style="padding: 10px;">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Isi Konten</label>
+                        <textarea class="form-control" rows="8" placeholder="Tulis isi artikel disini..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Terbitkan Artikel</button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="admin_script.js"></script>
+</body>
+</html>

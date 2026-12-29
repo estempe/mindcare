@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindCare - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fas fa-brain"></i> MindCare
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Beranda</a></li>
+                <li><a href="edukasi.html">Edukasi</a></li>
+                <li><a href="tes.html">Tes Mandiri</a></li>
+                <li><a href="konseling.html">Konseling</a></li>
+                <li><a href="forum.html">Forum</a></li>
+            </ul>
+        </nav>
+        <a href="login.html" class="btn-masuk">Masuk</a>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Kesehatan Mentalmu adalah Prioritas</h1>
+                <p>MindCare hadir sebagai teman yang bisa diandalkan. Temukan dukungan, edukasi, dan konsultasi profesional di satu tempat yang aman.</p>
+                <div class="hero-buttons">
+                    <a href="tes.html" class="btn btn-primary"><i class="fas fa-clipboard-check"></i> Cek Kondisi Mentalmu</a>
+                    <a href="konseling.html" class="btn btn-outline"><i class="fas fa-comments"></i> Konseling Sekarang</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2 class="features-title">Fitur Unggulan</h2>
+            <div class="features-grid">
+                <a href="edukasi.html" class="card" style="display: block; color: inherit;">
+                    <div class="card-icon"><i class="fas fa-book-open"></i></div>
+                    <h3>Artikel Edukasi</h3>
+                    <p style="font-size: 14px; color: #666;">Pelajari cara mengelola stres dan emosi lewat artikel yang mudah dipahami.</p>
+                </a>
+
+                <a href="konseling.html" class="card" style="display: block; color: inherit;">
+                    <div class="card-icon"><i class="fas fa-headset"></i></div>
+                    <h3>Konseling Online</h3>
+                    <p style="font-size: 14px; color: #666;">Terhubung dengan psikolog atau psikiater profesional melalui chat atau video call.</p>
+                </a>
+
+                <a href="forum.html" class="card" style="display: block; color: inherit;">
+                    <div class="card-icon"><i class="fas fa-users"></i></div>
+                    <h3>Komunitas Aman</h3>
+                    <p style="font-size: 14px; color: #666;">Berbagi cerita di forum anonim yang suportif dan tidak menghakimi.</p>
+                </a>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="sdg-banner">
+                <h3>Mendukung SDGs Nomor 3</h3>
+                <p>Good Health and Well-Being. Kami berkomitmen meningkatkan akses layanan kesehatan jiwa di Indonesia.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="logo footer-logo"><i class="fas fa-brain"></i> MindCare</div>
+            <p>MindCare adalah platform kesehatan mental yang didedikasikan untuk membantu masyarakat Indonesia.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+            <div class="copyright">© 2025 Kelompok 3 LB80 - Business Information Technology | School of Information System. All Rights Reserved.</div>
+        </div>
+    </footer>
+
+    <div class="sos-btn">
+        <i class="fas fa-phone-alt"></i> SOS / Darurat
+    </div>
+
+    <div id="emergencyModal" class="modal-overlay">
+        <div class="modal-content">
+            <h2>Bantuan Darurat</h2>
+            <p>Jangan ragu untuk meminta bantuan jika Anda atau orang terdekat dalam bahaya.</p>
+            <div class="emergency-btn-group">
+                <button class="emer-btn"><i class="fas fa-ambulance"></i> Ambulance (119)</button>
+                <button class="emer-btn"><i class="fas fa-heartbeat"></i> Hotline Kemenkes (119 ext 8)</button>
+                <button class="emer-btn"><i class="fas fa-globe"></i> Lembaga Pencegahan Bunuh Diri</button>
+            </div>
+            <button class="close-modal-btn">Tutup</button>
+        </div>
+    </div>
+
+    <script src="user_script.js"></script>
+</body>
+</html>
